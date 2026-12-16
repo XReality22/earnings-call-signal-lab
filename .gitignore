@@ -4,3 +4,4 @@ data/demo/
 outputs/
 .env
 __pycache__/
+docs/qa_audit_sample.csv
